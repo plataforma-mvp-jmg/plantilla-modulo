@@ -25,6 +25,7 @@ Requisitos: Node 26 y pnpm (`corepack enable pnpm`).
 ```bash
 pnpm install
 pnpm verify        # copia de auth, lint, tipos, tests y build
+pnpm check         # lo mismo, con salida compacta (la que usa la IA)
 pnpm dev           # http://127.0.0.1:3101 (usa la plataforma local en :8080)
 ```
 
